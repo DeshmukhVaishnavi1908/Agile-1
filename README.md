@@ -8,6 +8,4 @@ department management system
 - GitHub
 - Agile Board
 - Markdown
-## Branching Stratergy
-- main:stable code
-- feature branches:individual features
+
