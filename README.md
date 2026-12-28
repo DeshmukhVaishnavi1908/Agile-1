@@ -8,4 +8,8 @@ department management system
 - GitHub
 - Agile Board
 - Markdown
+## Language
+- Java
+- Python
+- CSS
 
